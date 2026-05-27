@@ -1,0 +1,362 @@
+[
+  {
+    "id": "vocab-001",
+    "term": "wearable device",
+    "chinese": "穿戴式设备",
+    "category": "product-category",
+    "exampleSentence": "Our factory specializes in wearable device manufacturing, including smartwatches and fitness trackers.",
+    "tags": ["product", "wearable", "general"]
+  },
+  {
+    "id": "vocab-002",
+    "term": "smartwatch",
+    "chinese": "智能手表",
+    "category": "product-category",
+    "exampleSentence": "The new smartwatch model features heart rate monitoring and GPS tracking.",
+    "tags": ["product", "wearable", "watch"]
+  },
+  {
+    "id": "vocab-003",
+    "term": "smart band",
+    "chinese": "智能手环",
+    "category": "product-category",
+    "exampleSentence": "Smart bands are more affordable than smartwatches but still cover the core health tracking features.",
+    "tags": ["product", "wearable", "band"]
+  },
+  {
+    "id": "vocab-004",
+    "term": "wearable tracker",
+    "chinese": "穿戴式追踪器",
+    "category": "product-category",
+    "exampleSentence": "This wearable tracker monitors steps, heart rate, and sleep patterns throughout the day.",
+    "tags": ["product", "wearable", "fitness"]
+  },
+  {
+    "id": "vocab-005",
+    "term": "sample",
+    "chinese": "样品",
+    "category": "project-phase",
+    "exampleSentence": "We plan to ship the DVT samples by the end of this month.",
+    "tags": ["project", "sample", "general"]
+  },
+  {
+    "id": "vocab-006",
+    "term": "prototype",
+    "chinese": "原型机",
+    "category": "project-phase",
+    "exampleSentence": "The first prototype is ready for initial functional testing.",
+    "tags": ["project", "prototype", "early-stage"]
+  },
+  {
+    "id": "vocab-007",
+    "term": "EVT",
+    "chinese": "工程验证测试",
+    "category": "project-phase",
+    "exampleSentence": "We are currently in the EVT phase and the first batch of engineering samples is being built.",
+    "tags": ["project", "phase", "engineering"]
+  },
+  {
+    "id": "vocab-008",
+    "term": "DVT",
+    "chinese": "设计验证测试",
+    "category": "project-phase",
+    "exampleSentence": "DVT samples will include all the final components and go through full reliability testing.",
+    "tags": ["project", "phase", "design"]
+  },
+  {
+    "id": "vocab-009",
+    "term": "PVT",
+    "chinese": "生产验证测试",
+    "category": "project-phase",
+    "exampleSentence": "PVT is the last phase before mass production — we validate the production line and process capability.",
+    "tags": ["project", "phase", "production"]
+  },
+  {
+    "id": "vocab-010",
+    "term": "MP",
+    "chinese": "量产",
+    "category": "project-phase",
+    "exampleSentence": "Once PVT is approved, we'll move into MP with a pilot run of 500 units.",
+    "tags": ["project", "phase", "mass production"]
+  },
+  {
+    "id": "vocab-011",
+    "term": "mass production",
+    "chinese": "大规模量产",
+    "category": "production",
+    "exampleSentence": "We're ready to move into mass production. All quality gates have been passed.",
+    "tags": ["production", "phase", "general"]
+  },
+  {
+    "id": "vocab-012",
+    "term": "firmware",
+    "chinese": "固件",
+    "category": "hardware-software",
+    "exampleSentence": "The Bluetooth disconnection issue was traced to a firmware bug in the power management module.",
+    "tags": ["software", "firmware", "technical"]
+  },
+  {
+    "id": "vocab-013",
+    "term": "hardware",
+    "chinese": "硬件",
+    "category": "hardware-software",
+    "exampleSentence": "The hardware design is finalized, but we're still optimizing the firmware.",
+    "tags": ["hardware", "technical"]
+  },
+  {
+    "id": "vocab-014",
+    "term": "battery life",
+    "chinese": "电池续航",
+    "category": "specification",
+    "exampleSentence": "The target battery life for this smartwatch is seven days with typical use.",
+    "tags": ["spec", "battery", "performance"]
+  },
+  {
+    "id": "vocab-015",
+    "term": "Bluetooth connection",
+    "chinese": "蓝牙连接",
+    "category": "specification",
+    "exampleSentence": "We tested the Bluetooth connection stability across a range of 10 meters with no drops.",
+    "tags": ["connectivity", "Bluetooth", "testing"]
+  },
+  {
+    "id": "vocab-016",
+    "term": "waterproof test",
+    "chinese": "防水测试",
+    "category": "testing",
+    "exampleSentence": "The waterproof test simulates submersion at 50 meters for 10 minutes, per the 5ATM standard.",
+    "tags": ["testing", "waterproof", "reliability"]
+  },
+  {
+    "id": "vocab-017",
+    "term": "reliability test",
+    "chinese": "可靠性测试",
+    "category": "testing",
+    "exampleSentence": "The full reliability test cycle for a new wearable product takes about three to four weeks.",
+    "tags": ["testing", "reliability", "quality"]
+  },
+  {
+    "id": "vocab-018",
+    "term": "aging test",
+    "chinese": "老化测试",
+    "category": "testing",
+    "exampleSentence": "We run an accelerated aging test to simulate one year of wear and tear in about two weeks.",
+    "tags": ["testing", "aging", "reliability"]
+  },
+  {
+    "id": "vocab-019",
+    "term": "drop test",
+    "chinese": "跌落测试",
+    "category": "testing",
+    "exampleSentence": "The drop test simulates real-world use — we test from about 1.5 meters onto a hard surface.",
+    "tags": ["testing", "drop", "durability"]
+  },
+  {
+    "id": "vocab-020",
+    "term": "root cause",
+    "chinese": "根本原因",
+    "category": "quality",
+    "exampleSentence": "We've identified the root cause: the antenna placement caused interference from the metal watch case.",
+    "tags": ["quality", "problem-solving", "analysis"]
+  },
+  {
+    "id": "vocab-021",
+    "term": "root cause analysis",
+    "chinese": "根因分析",
+    "category": "quality",
+    "exampleSentence": "Our engineering team has completed the root cause analysis and we're now implementing the fix.",
+    "tags": ["quality", "problem-solving", "analysis"]
+  },
+  {
+    "id": "vocab-022",
+    "term": "corrective action",
+    "chinese": "纠正措施",
+    "category": "quality",
+    "exampleSentence": "For any manufacturing defect, we'll implement corrective action on the production line within 48 hours.",
+    "tags": ["quality", "problem-solving", "action"]
+  },
+  {
+    "id": "vocab-023",
+    "term": "failure analysis",
+    "chinese": "失效分析",
+    "category": "quality",
+    "exampleSentence": "Our quality team will provide a failure analysis report within five working days.",
+    "tags": ["quality", "analysis", "after-sales"]
+  },
+  {
+    "id": "vocab-024",
+    "term": "delivery schedule",
+    "chinese": "交付排期",
+    "category": "production",
+    "exampleSentence": "I'll send you the updated delivery schedule after we confirm the shipment date.",
+    "tags": ["delivery", "schedule", "logistics"]
+  },
+  {
+    "id": "vocab-025",
+    "term": "lead time",
+    "chinese": "交付周期",
+    "category": "production",
+    "exampleSentence": "The lead time for a repeat order is about six weeks from order confirmation to shipment.",
+    "tags": ["delivery", "time", "procurement"]
+  },
+  {
+    "id": "vocab-026",
+    "term": "tooling schedule",
+    "chinese": "模具排期",
+    "category": "production",
+    "exampleSentence": "The tooling schedule for the new watch case is about four weeks, including final inspection.",
+    "tags": ["tooling", "schedule", "production"]
+  },
+  {
+    "id": "vocab-027",
+    "term": "sample approval",
+    "chinese": "样品确认",
+    "category": "project-phase",
+    "exampleSentence": "We need your sample approval before we can proceed to the next phase.",
+    "tags": ["sample", "approval", "milestone"]
+  },
+  {
+    "id": "vocab-028",
+    "term": "customer requirement",
+    "chinese": "客户需求",
+    "category": "project-management",
+    "exampleSentence": "Please review the updated customer requirement document and let us know if anything is missing.",
+    "tags": ["requirement", "customer", "spec"]
+  },
+  {
+    "id": "vocab-029",
+    "term": "risk assessment",
+    "chinese": "风险评估",
+    "category": "project-management",
+    "exampleSentence": "We've done a risk assessment for the new sensor integration and identified two medium-level risks.",
+    "tags": ["risk", "assessment", "planning"]
+  },
+  {
+    "id": "vocab-030",
+    "term": "test report",
+    "chinese": "测试报告",
+    "category": "testing",
+    "exampleSentence": "The full test report will be ready by Friday — I'll share it with you as soon as it's finalized.",
+    "tags": ["testing", "report", "documentation"]
+  },
+  {
+    "id": "vocab-031",
+    "term": "quality control",
+    "chinese": "质量控制",
+    "category": "quality",
+    "exampleSentence": "We have quality control checkpoints at every key station on the production line.",
+    "tags": ["quality", "control", "production"]
+  },
+  {
+    "id": "vocab-032",
+    "term": "quality gate",
+    "chinese": "质量关卡",
+    "category": "quality",
+    "exampleSentence": "Each phase has a quality gate — the project can't move forward until all criteria are met.",
+    "tags": ["quality", "gate", "process"]
+  },
+  {
+    "id": "vocab-033",
+    "term": "yield rate",
+    "chinese": "良率",
+    "category": "production",
+    "exampleSentence": "The yield rate during the pilot run was 97%, which is within our target range.",
+    "tags": ["production", "yield", "quality"]
+  },
+  {
+    "id": "vocab-034",
+    "term": "pilot run",
+    "chinese": "试产",
+    "category": "production",
+    "exampleSentence": "We'll start with a pilot run of 500 units to confirm the production line is stable.",
+    "tags": ["production", "pilot", "ramp-up"]
+  },
+  {
+    "id": "vocab-035",
+    "term": "shipment",
+    "chinese": "出货",
+    "category": "production",
+    "exampleSentence": "The first shipment is scheduled for June 15th, with approximately 5,000 units.",
+    "tags": ["shipment", "logistics", "delivery"]
+  },
+  {
+    "id": "vocab-036",
+    "term": "packaging inspection",
+    "chinese": "包装检验",
+    "category": "quality",
+    "exampleSentence": "We do a packaging inspection on every batch before shipment to ensure everything meets the brand guidelines.",
+    "tags": ["quality", "packaging", "inspection"]
+  },
+  {
+    "id": "vocab-037",
+    "term": "BOM",
+    "chinese": "物料清单",
+    "category": "project-management",
+    "exampleSentence": "I'll send you the updated BOM with the new strap material cost for your review.",
+    "tags": ["cost", "BOM", "procurement"]
+  },
+  {
+    "id": "vocab-038",
+    "term": "SOP",
+    "chinese": "标准操作流程",
+    "category": "production",
+    "exampleSentence": "We follow a strict SOP for each assembly station to ensure consistency.",
+    "tags": ["process", "SOP", "production"]
+  },
+  {
+    "id": "vocab-039",
+    "term": "ramp-up plan",
+    "chinese": "产能爬坡计划",
+    "category": "production",
+    "exampleSentence": "The ramp-up plan shows we'll reach full capacity of 5,000 units per day by week three.",
+    "tags": ["production", "capacity", "planning"]
+  },
+  {
+    "id": "vocab-040",
+    "term": "IP rating",
+    "chinese": "防护等级",
+    "category": "specification",
+    "exampleSentence": "This smartwatch has an IP68 rating, which means it's dust-tight and can be submerged in water.",
+    "tags": ["spec", "waterproof", "certification"]
+  },
+  {
+    "id": "vocab-041",
+    "term": "FCC / CE certification",
+    "chinese": "FCC / CE 认证",
+    "category": "testing",
+    "exampleSentence": "We work with certified third-party labs for FCC and CE certification testing.",
+    "tags": ["certification", "compliance", "regulatory"]
+  },
+  {
+    "id": "vocab-042",
+    "term": "SpO2",
+    "chinese": "血氧饱和度",
+    "category": "specification",
+    "exampleSentence": "Adding SpO2 sensing would require a different optical sensor module and additional firmware work.",
+    "tags": ["spec", "sensor", "health"]
+  },
+  {
+    "id": "vocab-043",
+    "term": "bench test",
+    "chinese": "台架测试 / 快速验证",
+    "category": "testing",
+    "exampleSentence": "We've verified the fix in a quick bench test before proceeding to full validation.",
+    "tags": ["testing", "verification", "quick-test"]
+  },
+  {
+    "id": "vocab-044",
+    "term": "interference",
+    "chinese": "干扰",
+    "category": "hardware-software",
+    "exampleSentence": "The Bluetooth instability was caused by signal interference from the metal watch case.",
+    "tags": ["technical", "signal", "hardware"]
+  },
+  {
+    "id": "vocab-045",
+    "term": "SMT line",
+    "chinese": "SMT 贴片产线",
+    "category": "production",
+    "exampleSentence": "You'll see our SMT line and the assembly area for wearable products during the factory tour.",
+    "tags": ["production", "SMT", "PCB"]
+  }
+]

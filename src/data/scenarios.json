@@ -1,0 +1,381 @@
+[
+  {
+    "id": "scenario-customer-visit",
+    "title": "Customer Visit Reception",
+    "titleZh": "客户来访接待",
+    "category": "reception",
+    "difficulty": "beginner",
+    "description": "A customer from an international brand is visiting your factory for the first time. You need to welcome them, guide them to the meeting room, and briefly explain the day's agenda.",
+    "background": "外国客户到访工厂或办公室，PM 在大堂、会议室或前台区域进行首次接待。场景发生在正式会议开始之前，目的是让客户感到被欢迎并了解当天大致安排。",
+    "trainingGoals": [
+      "用英文问候客户并确认对方身份和来访目的",
+      "引导客户到会议室或接待区域",
+      "简要介绍当天的会议或参观流程",
+      "用自然、亲切但不啰嗦的口气完成寒暄"
+    ],
+    "sampleQuestions": [
+      "How long have you been working here?",
+      "Is this your main factory for wearable products?",
+      "Will we be able to see the production line today?",
+      "How many people are on your project team?",
+      "What is the schedule for today's visit?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "How long have you been working here?",
+        "answer": "I've been with the company for about three years. I started as a project coordinator and now I'm the PM for wearable device projects. So I've been working on smartwatch and smart band programs for most of that time.",
+        "note": "用 I've been with the company 比 I have been working here 更自然，补充背景信息能建立信任。"
+      },
+      {
+        "question": "Will we be able to see the production line today?",
+        "answer": "Yes, definitely. We've arranged a factory tour after the morning meeting. You'll see our SMT line and the assembly area for wearable products. Our production supervisor will walk you through the key stations.",
+        "note": "给出肯定答复后补充具体安排，让客户感到行程被认真规划过。"
+      }
+    ],
+    "keyVocabulary": ["reception", "visitor badge", "factory tour", "meeting agenda", "conference room", "production line", "show you around", "make yourself comfortable"],
+    "commonMistakes": [
+      {
+        "unnatural": "I will take you to go to meeting room.",
+        "better": "Let me take you to the meeting room.",
+        "reason": "to go 多余，take you to 已经表达了带去的意思。"
+      },
+      {
+        "unnatural": "You can sit here and rest.",
+        "better": "Please have a seat. Make yourself comfortable.",
+        "reason": "sit here and rest 太生硬，Please have a seat 是地道表达。"
+      }
+    ]
+  },
+  {
+    "id": "scenario-company-intro",
+    "title": "Company & Project Team Introduction",
+    "titleZh": "公司 / 项目组介绍",
+    "category": "introduction",
+    "difficulty": "beginner",
+    "description": "A new customer is meeting your team for the first time. You need to introduce your company background, main business, and the project team structure.",
+    "background": "客户来访或首次项目对接时，PM 需要简要介绍公司和项目组情况，包括公司规模、主营业务、项目组人员配置和穿戴产品经验。目标是让客户快速建立信任。",
+    "trainingGoals": [
+      "用英文简要介绍公司背景和主营业务",
+      "说明项目组的规模和角色分工",
+      "突出团队在穿戴类电子产品方面的经验",
+      "让客户感觉团队专业、可靠"
+    ],
+    "sampleQuestions": [
+      "Can you tell me a bit about your company's background?",
+      "How many wearable projects has your team handled before?",
+      "Who will be the main contact person for this project?",
+      "What is the typical team structure for a project like ours?",
+      "Do you have experience with products like ours?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "How many wearable projects has your team handled before?",
+        "answer": "Our team has delivered more than ten wearable projects over the past few years. That includes several smartwatch models, a couple of fitness trackers, and some smart ring projects. Most of our clients are brands from Europe and North America, so we're quite familiar with their quality and timeline expectations.",
+        "note": "给出具体数字和产品类型比笼统说 'many projects' 更有说服力。"
+      },
+      {
+        "question": "Who will be the main contact person for this project?",
+        "answer": "I'll be your main point of contact as the PM. For technical questions, our lead engineer Kevin will be included in all key discussions. You'll also have direct access to our quality engineer during the sampling and testing phase. I'll share our full contact list after this meeting.",
+        "note": "不只说自己，还列出其他关键联系人，展现团队完整性。"
+      }
+    ],
+    "keyVocabulary": ["company background", "project team", "main contact person", "point of contact", "team structure", "wearable device experience", "brand client", "dedicated team"],
+    "commonMistakes": [
+      {
+        "unnatural": "Our company is doing wearable products.",
+        "better": "Our company specializes in wearable device manufacturing.",
+        "reason": "doing 太模糊，specializes in 更准确地表达专注领域。"
+      },
+      {
+        "unnatural": "I am responsible for this project.",
+        "better": "I'll be the PM for this project — so I'll be your main point of contact.",
+        "reason": "responsible for 语法对但不够具体，PM 和 point of contact 更清晰地定义了角色。"
+      }
+    ]
+  },
+  {
+    "id": "scenario-lab-testing",
+    "title": "Lab & Testing Facility Introduction",
+    "titleZh": "实验室 / 测试场景介绍",
+    "category": "introduction",
+    "difficulty": "intermediate",
+    "description": "The customer wants to tour your lab and testing facilities. You need to introduce key testing capabilities for wearable devices, including water resistance, drop tests, and battery safety.",
+    "background": "客户提出要看实验室或测试环境，这是客户评估工厂能力的关键环节。对穿戴类电子产品来说，防水、跌落、电池安全、蓝牙连接测试是客户关注重点。",
+    "trainingGoals": [
+      "用英文介绍实验室概况和主要测试能力",
+      "逐一说明关键测试项目及其目的",
+      "解释测试标准和通过条件",
+      "回答客户关于测试流程和设备的提问"
+    ],
+    "sampleQuestions": [
+      "What reliability tests do you run for wearable devices?",
+      "How do you test water resistance for smartwatches?",
+      "Can you walk me through the battery safety testing process?",
+      "What is your typical testing timeline for a new project?",
+      "Do you do in-house testing or send it to a third-party lab?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "What reliability tests do you run for wearable devices?",
+        "answer": "For wearable products, we run a full set of reliability tests. That includes drop tests, temperature cycling, sweat resistance, button life cycling, and strap durability. For smartwatches, we also do water resistance testing — usually to IP68 or 5ATM depending on the product spec. We follow both our internal standards and any specific test protocols the customer requires.",
+        "note": "用列举方式让客户感受到测试体系的完整性，最后一句说明可以按客户要求定制。"
+      },
+      {
+        "question": "Do you do in-house testing or send it to a third-party lab?",
+        "answer": "Most reliability and environmental tests we do in-house — we have the equipment for that. But for certain certification tests, like FCC, CE, or RoHS, we work with certified third-party labs. We can coordinate all of that for you, so you don't need to manage it separately.",
+        "note": "区分内部测试和外部认证，强调可以帮客户一站式协调。"
+      }
+    ],
+    "keyVocabulary": ["reliability test", "water resistance", "IP68", "5ATM", "drop test", "battery safety test", "temperature cycling", "sweat resistance", "button life test", "certification", "FCC", "CE", "RoHS", "third-party lab", "test protocol", "pass criteria"],
+    "commonMistakes": [
+      {
+        "unnatural": "We can test the water problem.",
+        "better": "We can run water resistance tests.",
+        "reason": "water problem 表述不清晰，water resistance test 是标准术语。"
+      },
+      {
+        "unnatural": "Our testing is very strong.",
+        "better": "Our testing capabilities are quite comprehensive.",
+        "reason": "strong 不用于描述测试能力，comprehensive 更准确。"
+      }
+    ]
+  },
+  {
+    "id": "scenario-progress-report",
+    "title": "Project Progress Report",
+    "titleZh": "项目进度汇报",
+    "category": "reporting",
+    "difficulty": "intermediate",
+    "description": "The customer wants a status update on the smartwatch project. You need to report on the current phase (EVT/DVT/PVT), completed milestones, ongoing work, risks, and the next steps.",
+    "background": "项目进行中，PM 需要定期向外国客户汇报进度。汇报内容通常包括当前阶段、关键节点完成情况、待解决问题和下一步计划。客户最关心的是否按计划走、有没有风险、什么时候能看到下一批样品。",
+    "trainingGoals": [
+      "用英文清晰汇报项目当前阶段和整体进度",
+      "说明已完成的关键节点和正在进行的工作",
+      "提前同步任何可能影响进度的风险",
+      "给出下一阶段的时间节点和交付物"
+    ],
+    "sampleQuestions": [
+      "What is the current project status?",
+      "Are we still on track for the original timeline?",
+      "When can we expect the next batch of samples?",
+      "Have all the EVT issues been resolved?",
+      "What are the main risks right now?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "Are we still on track for the original timeline?",
+        "answer": "Mostly yes, but I want to flag one thing. The tooling for the new watch case is taking a bit longer than expected — about five extra days. The good news is that our team has already adjusted the other tasks in parallel, so the overall project timeline should not be affected. We're still targeting DVT samples by the end of this month.",
+        "note": "先给整体结论，再具体说明风险项，最后给安抚性补充——这是 PM 汇报的标准三段式。"
+      },
+      {
+        "question": "When can we expect the next batch of samples?",
+        "answer": "We're planning to ship the DVT samples by the 25th. That's 20 units — ten for your internal testing and ten for reliability testing on our side. I'll send you the tracking number as soon as they go out.",
+        "note": "给出具体日期和数量，让客户知道你在精确管理而非模糊承诺。"
+      }
+    ],
+    "keyVocabulary": ["project status", "progress update", "EVT", "DVT", "PVT", "milestone", "on track", "behind schedule", "timeline", "deliverable", "flag a risk", "adjust the plan", "next steps"],
+    "commonMistakes": [
+      {
+        "unnatural": "The project is going normally.",
+        "better": "The project is on track.",
+        "reason": "normally 不自然，on track 是项目汇报标准表达。"
+      },
+      {
+        "unnatural": "We will finish soon, maybe next week.",
+        "better": "We expect to wrap up this phase by next Wednesday.",
+        "reason": "maybe 显得不专业，PM 应给出具体日期和确定性表达。"
+      }
+    ]
+  },
+  {
+    "id": "scenario-sample-issue",
+    "title": "Sample Issue Explanation",
+    "titleZh": "样品问题解释",
+    "category": "issue-resolution",
+    "difficulty": "advanced",
+    "description": "The customer received samples and found issues — such as Bluetooth instability, battery drain, or cosmetic defects. You need to explain the root cause, investigation progress, and the fix plan.",
+    "background": "客户收到样品后发现了问题——可能是外观瑕疵、功能异常、测试未通过或与规格不符。这个场景考验 PM 的沟通能力：既要诚实面对问题、不推卸责任，又要让客户相信团队有能力解决。",
+    "trainingGoals": [
+      "用英文确认客户反馈的问题并致谢",
+      "说明团队已经进行了哪些排查",
+      "解释问题的根因或当前分析进展",
+      "给出解决方案和预计修复时间",
+      "让客户感受到问题在掌控之中"
+    ],
+    "sampleQuestions": [
+      "What caused this issue with the samples?",
+      "How long will it take to fix this?",
+      "Has this issue appeared in previous projects?",
+      "Will this affect the overall project timeline?",
+      "Can you guarantee this won't happen again in the next batch?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "What caused this issue with the samples?",
+        "answer": "Our engineering team has done a root cause analysis. It turns out the issue was with the Bluetooth antenna placement — there was slight interference from the metal watch case. We've already redesigned the antenna layout and verified the fix in a quick bench test. We'll include the updated design in the next sample round.",
+        "note": "先说已做根因分析（展现行动力），再解释技术原因（展现专业度），最后说已修复（让客户放心）。"
+      },
+      {
+        "question": "How long will it take to fix this?",
+        "answer": "The redesign itself is done. We're now running a quick validation test to confirm the fix is solid. Including that, I'd say we need about seven working days before we can ship updated samples. I'll keep you posted on the test results by this Thursday.",
+        "note": "区分设计完成和验证完成，给客户透明的进度感。最后加一个中间汇报节点增强信任。"
+      }
+    ],
+    "keyVocabulary": ["sample issue", "sample defect", "root cause analysis", "troubleshoot", "antenna placement", "interference", "battery drain", "cosmetic issue", "firmware bug", "bench test", "updated sample", "corrective action"],
+    "commonMistakes": [
+      {
+        "unnatural": "The sample has a problem, we don't know why.",
+        "better": "We've identified a sample issue and the team is currently investigating the root cause.",
+        "reason": "don't know why 显得不够专业，investigating the root cause 表明团队在行动。"
+      },
+      {
+        "unnatural": "This problem never happened before.",
+        "better": "This is the first time we've seen this particular issue, so we're treating it as a priority.",
+        "reason": "never happened before 像是在找借口，转成 priority 表态更积极。"
+      }
+    ]
+  },
+  {
+    "id": "scenario-requirement-change",
+    "title": "Customer Requirement Change Communication",
+    "titleZh": "客户需求变更沟通",
+    "category": "negotiation",
+    "difficulty": "advanced",
+    "description": "The customer wants to change a requirement mid-project — such as switching strap material, adding a sensor, or upgrading the display. You need to assess the impact and communicate it professionally.",
+    "background": "项目进行中客户突然提出需求变更。PM 需要评估变更影响（时间、成本、技术可行性）并与客户沟通。难点在于既要尊重客户需求、不能直接拒绝，又要清楚说明变更带来的代价。",
+    "trainingGoals": [
+      "用英文确认收到客户的需求变更请求",
+      "说明变更对时间、成本、技术的影响",
+      "给出替代方案或折中建议",
+      "引导客户确认是否继续推进变更",
+      "保持合作姿态，不说做不到而说需要额外时间/成本"
+    ],
+    "sampleQuestions": [
+      "Can we change the strap material from silicone to woven nylon?",
+      "How much would it delay the project if we add SpO2 sensing?",
+      "Is it too late to update the display to an AMOLED panel?",
+      "What would be the cost impact of upgrading the waterproof rating?",
+      "Can we do half the order with the old spec and half with the new spec?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "Can we change the strap material from silicone to woven nylon?",
+        "answer": "Yes, that's definitely possible. We've worked with woven nylon straps on previous projects, so we have qualified suppliers for that. The tooling for the strap buckle would need a minor adjustment, which adds about ten days. The per-unit cost for woven nylon is also slightly higher — I'll send you the updated BOM cost for your review. If the timeline is the priority, we could also consider launching with silicone first and introducing the nylon option as a second wave.",
+        "note": "先说可行（不拒绝），再说时间和成本影响（透明），最后给替代方案（有退路）。"
+      },
+      {
+        "question": "How much would it delay the project if we add SpO2 sensing?",
+        "answer": "Adding SpO2 would require a different optical sensor module and additional firmware work, so it's not a small change. Our rough estimate is that it would push the DVT phase back by four to five weeks. I'd suggest we do a quick feasibility review first — I can have the engineering assessment ready by early next week, and then you can decide if the feature is worth the timeline impact.",
+        "note": "先说明不是小改动（管理预期），给具体时间影响（可量化），建议先做评审再决策（不替客户做决定）。"
+      }
+    ],
+    "keyVocabulary": ["requirement change", "scope change", "change request", "feasibility review", "impact assessment", "tooling adjustment", "BOM cost", "timeline impact", "trade-off", "alternative solution", "phased approach", "firmware update"],
+    "commonMistakes": [
+      {
+        "unnatural": "This change is too difficult, we cannot do it.",
+        "better": "This change is technically possible, but it will have a significant timeline and cost impact. Let me walk you through the details.",
+        "reason": "直接说做不到会让客户失望，先肯定可行性再说明代价是专业做法。"
+      },
+      {
+        "unnatural": "If you change it, the project will be late.",
+        "better": "If we go ahead with this change, the timeline would shift by about four weeks. Let's look at the trade-offs together.",
+        "reason": "语气生硬缺乏合作感，用 we 和 together 体现协作而非对立。"
+      }
+    ]
+  },
+  {
+    "id": "scenario-schedule-delay",
+    "title": "Delivery Delay Explanation",
+    "titleZh": "交期延迟说明",
+    "category": "crisis-communication",
+    "difficulty": "advanced",
+    "description": "The project delivery is delayed due to material shortage, tooling issues, or test failures. You need to inform the customer early, explain the reason honestly, and present a recovery plan.",
+    "background": "由于物料短缺、模具问题、测试未通过或其他不可控因素，项目交期需要延迟。这是 PM 工作中最难沟通的场景之一。关键原则是提前沟通、诚实说明原因、带方案沟通。",
+    "trainingGoals": [
+      "用英文尽早通知客户交期可能延迟",
+      "清晰地解释延迟原因和技术/供应背景",
+      "给出团队已经在做的补救措施",
+      "提供新的时间节点",
+      "保持透明、不回避责任"
+    ],
+    "sampleQuestions": [
+      "Why is the delivery delayed?",
+      "When can we realistically expect delivery now?",
+      "Is there anything we can do from our side to speed things up?",
+      "Has this happened with other projects?",
+      "What guarantees do we have that the new date won't slip again?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "Why is the delivery delayed?",
+        "answer": "The main reason is that our battery cell supplier had a quality issue with their last batch. We rejected the whole batch rather than risk using subpar cells in your product. We've already sourced from a backup supplier and they're shipping the replacement cells this week. I'd rather be transparent about a two-week delay now than ship something that doesn't meet our quality standards.",
+        "note": "解释原因后强调是为质量把关而拒收（把被动变主动），给出已启动的补救措施。"
+      },
+      {
+        "question": "What guarantees do we have that the new date won't slip again?",
+        "answer": "That's a fair question. We've taken three steps to make sure the new date holds. First, we've switched to a supplier we've used successfully on five previous projects. Second, we've added a one-week buffer in the schedule for the remaining phases. Third, I'll be sending you daily updates for the next two weeks so you can see the progress in real time. If anything changes, you'll hear from me the same day.",
+        "note": "先认可客户担忧的合理性，然后用具体的三个步骤给客户信心，最后承诺透明沟通。"
+      }
+    ],
+    "keyVocabulary": ["delivery delay", "shipment delay", "material shortage", "quality issue", "supplier", "backup supplier", "buffer time", "revised timeline", "mitigation plan", "daily update", "transparency", "expedite"],
+    "commonMistakes": [
+      {
+        "unnatural": "The delivery will be late, sorry.",
+        "better": "I need to let you know that we're facing a delay. Here's why — and here's what we're doing about it.",
+        "reason": "太简单没有原因和方案，客户听完只会更焦虑。"
+      },
+      {
+        "unnatural": "We cannot deliver on time because of the supplier.",
+        "better": "Our battery supplier had a batch quality issue. We've already switched to our backup supplier to minimize the delay.",
+        "reason": "直接甩锅给供应商不专业，应该说供应商问题 + 我们已经采取的行动。"
+      }
+    ]
+  },
+  {
+    "id": "scenario-mass-production",
+    "title": "Mass Production & Product Delivery Communication",
+    "titleZh": "量产 / 产品交付沟通",
+    "category": "delivery",
+    "difficulty": "intermediate",
+    "description": "The project is entering PVT and mass production. You need to communicate the production readiness, ramp-up plan, first shipment schedule, and after-sales quality support.",
+    "background": "项目进入 PVT 和 MP 阶段，PM 需要沟通量产准备情况、产能爬坡计划、首批出货安排和出货后的质量支持。核心是让客户对量产质量和出货节奏有信心。",
+    "trainingGoals": [
+      "用英文沟通量产准备状态和 readiness 检查结果",
+      "说明产能爬坡计划和首批出货时间",
+      "确认出货前需要客户提供的文件或批准",
+      "沟通出货后的质量跟踪和售后支持安排"
+    ],
+    "sampleQuestions": [
+      "Are we ready to start mass production?",
+      "What is the ramp-up plan for the first month?",
+      "How do you ensure consistent quality during mass production?",
+      "Can we split the first shipment into two batches?",
+      "How do you handle defects found after shipment?"
+    ],
+    "recommendedAnswers": [
+      {
+        "question": "What is the ramp-up plan for the first month?",
+        "answer": "We'll start with a pilot run of 500 units to confirm the line is stable. Once that passes our internal quality gate — which usually takes two to three days — we'll ramp up to 2,000 units per day. By week three, we should be at full capacity, which is about 5,000 units per day. So for the first month, we're looking at roughly 80,000 to 100,000 units total, depending on yield. I'll share the weekly output report so you can track it.",
+        "note": "用小批量→爬坡→满产的逻辑讲产能计划，给出具体数字增加可信度。"
+      },
+      {
+        "question": "How do you handle defects found after shipment?",
+        "answer": "We have a standard after-sales process for that. First, our quality team will analyze the returned unit and provide a failure analysis report within five working days. If it's a manufacturing defect, we take full responsibility — we'll replace the unit and implement corrective action on the line. For any batch-level issue identified, we also set up a sorting process for the remaining inventory. I'll share our full after-sales SOP with you before the first shipment goes out.",
+        "note": "完整的售后流程描述让客户放心，区分个别缺陷和批次问题展现专业度。"
+      }
+    ],
+    "keyVocabulary": ["mass production", "MP", "pilot run", "ramp-up plan", "production capacity", "daily output", "yield rate", "quality gate", "first shipment", "split shipment", "after-sales", "failure analysis", "corrective action", "SOP", "shipping documents"],
+    "commonMistakes": [
+      {
+        "unnatural": "We can make about 5000 a day, maybe more.",
+        "better": "Our full-capacity daily output is around 5,000 units, depending on yield.",
+        "reason": "maybe more 显得不精确，PM 应给出有条件的数字范围。"
+      },
+      {
+        "unnatural": "If there is a problem after shipping, we will help you.",
+        "better": "For any defect found after shipment, we'll provide a failure analysis report and take corrective action.",
+        "reason": "help you 太模糊，具体说明 FA 报告和纠正措施更显专业。"
+      }
+    ]
+  }
+]

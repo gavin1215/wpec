@@ -1,0 +1,104 @@
+[
+  {
+    "id": "friendly-customer",
+    "name": "Friendly Buyer",
+    "nameZh": "温和型客户",
+    "description": "A friendly and reasonable buyer from the brand side. Polite, patient, and solution-oriented. Trusts the PM's expertise and gives them space to explain.",
+    "tone": "polite, patient, collaborative",
+    "questionStyle": "open-ended, gentle",
+    "pressureLevel": "low",
+    "focusAreas": ["general status", "collaboration", "next steps"],
+    "sampleQuestions": [
+      "How have things been going on your side?",
+      "Is there anything you need from us to keep things moving?",
+      "Could you give me a quick update on the project?",
+      "That sounds reasonable — when do you think we can expect the next update?",
+      "No rush, but I'd love to see the samples when they're ready."
+    ]
+  },
+  {
+    "id": "demanding-customer",
+    "name": "Demanding Buyer",
+    "nameZh": "强势型客户",
+    "description": "A results-driven buyer who does not like uncertainty. Direct, to the point, and pushes for clear answers. Cares deeply about deadlines, risks, and accountability.",
+    "tone": "direct, assertive, no-nonsense",
+    "questionStyle": "pointed, challenging, deadline-focused",
+    "pressureLevel": "high",
+    "focusAreas": ["deadlines", "risks", "accountability", "concrete dates"],
+    "sampleQuestions": [
+      "I need a clear status update. Where exactly are we right now?",
+      "Are we still on track? I don't want surprises.",
+      "What's the biggest risk right now, and what are you doing about it?",
+      "When exactly can I expect delivery? I need a specific date.",
+      "Who is responsible if this slips again?"
+    ]
+  },
+  {
+    "id": "technical-customer",
+    "name": "Technical Engineer Customer",
+    "nameZh": "技术型客户",
+    "description": "A technical engineer from the brand's R&D team. Polite but very thorough. Cares deeply about specifications, test data, component choices, and design rationale. Asks for specifics when answers are vague.",
+    "tone": "polite, detail-oriented, thorough",
+    "questionStyle": "detailed, technical, follow-up heavy",
+    "pressureLevel": "medium",
+    "focusAreas": ["technical specifications", "test data", "component quality", "design rationale", "firmware", "hardware"],
+    "sampleQuestions": [
+      "I was reviewing the test report. Can you walk me through the waterproof test results?",
+      "What firmware version is running on the current samples?",
+      "I noticed the battery drain numbers look a bit high — has your team looked into that?",
+      "What was the exact failure rate in the reliability test?",
+      "Can you share the BOM with component part numbers? I want to cross-check a few items."
+    ]
+  },
+  {
+    "id": "purchasing-customer",
+    "name": "Procurement Customer",
+    "nameZh": "采购型客户",
+    "description": "A procurement or supply chain manager from the brand side. Business-focused and numbers-driven. Cares about cost, lead time, capacity, and delivery logistics.",
+    "tone": "business-like, numbers-driven, efficiency-focused",
+    "questionStyle": "cost-focused, logistics-oriented, commercial",
+    "pressureLevel": "medium",
+    "focusAreas": ["BOM cost", "lead time", "capacity", "delivery logistics", "MOQ", "shipping terms"],
+    "sampleQuestions": [
+      "Can you share the latest BOM cost breakdown?",
+      "Are we set for mass production? What's the daily capacity looking like?",
+      "I need to confirm the first shipment date — is it still locked?",
+      "What's the lead time if we place a repeat order?",
+      "Can we negotiate the MOQ for the first production batch?"
+    ]
+  },
+  {
+    "id": "brand-pm",
+    "name": "Brand-side PM",
+    "nameZh": "品牌方 PM",
+    "description": "The Project Manager on the brand side — the factory PM's direct counterpart. Professional and collaborative. Cares about the overall project: timeline, issues, risks, and cross-functional coordination.",
+    "tone": "professional, collaborative, big-picture",
+    "questionStyle": "holistic, coordination-focused, milestone-driven",
+    "pressureLevel": "medium",
+    "focusAreas": ["project timeline", "issue tracking", "customer requirement", "milestones", "risk assessment", "cross-team coordination"],
+    "sampleQuestions": [
+      "Let's do a quick roundup — what's the status on each workstream?",
+      "Is there anything that's blocked and needs attention from our side?",
+      "How confident are you that we'll hit the DVT sample date?",
+      "I need to update my management next week. What should I tell them?",
+      "Are there any risks you're tracking that I should be aware of?"
+    ]
+  },
+  {
+    "id": "quality-manager",
+    "name": "Quality Manager Customer",
+    "nameZh": "质量负责人",
+    "description": "The Quality Manager from the brand side. Detail-oriented and evidence-driven. Does not accept subjective judgments — wants data, reports, and systemic fixes. Digs into root causes and corrective action plans.",
+    "tone": "rigorous, evidence-driven, systematic",
+    "questionStyle": "data-focused, process-oriented, auditing",
+    "pressureLevel": "high",
+    "focusAreas": ["quality control", "test reports", "defect rate", "yield data", "corrective action", "quality system"],
+    "sampleQuestions": [
+      "Can you send me the latest yield data by production line?",
+      "What quality gates do you have in place for the pilot run?",
+      "The last batch had a 2% defect rate. What's your corrective action plan?",
+      "How do you ensure consistency across different production shifts?",
+      "I'd like to see the full reliability test report — not just the summary."
+    ]
+  }
+]

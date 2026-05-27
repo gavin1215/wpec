@@ -1,0 +1,924 @@
+[
+  {
+    "id": "phrase-reception-001",
+    "category": "customer-reception",
+    "english": "Welcome to our factory. Thanks for making the trip.",
+    "chinese": "欢迎来到我们工厂，感谢您专程过来。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "welcome",
+      "greeting",
+      "factory visit"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Welcome to ______. Thanks for ______."
+  },
+  {
+    "id": "phrase-reception-002",
+    "category": "customer-reception",
+    "english": "How was your flight? I hope the journey wasn't too tiring.",
+    "chinese": "旅途怎么样？希望不算太累。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "greeting",
+      "small talk",
+      "travel"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "How was your ______? I hope ______."
+  },
+  {
+    "id": "phrase-reception-003",
+    "category": "customer-reception",
+    "english": "Let me take you to the conference room. Please follow me.",
+    "chinese": "我带您去会议室，请跟我来。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "guidance",
+      "meeting room"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Let me take you to ______. Please follow me."
+  },
+  {
+    "id": "phrase-reception-004",
+    "category": "customer-reception",
+    "english": "Can I get you something to drink? Coffee, tea, or water?",
+    "chinese": "想喝点什么？咖啡、茶还是水？",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "hospitality",
+      "drinks"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Can I get you ______?"
+  },
+  {
+    "id": "phrase-reception-005",
+    "category": "customer-reception",
+    "english": "Let me give you a quick overview of today's agenda.",
+    "chinese": "我先简单说一下今天的安排。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "agenda",
+      "schedule"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Let me give you a quick overview of ______."
+  },
+  {
+    "id": "phrase-reception-006",
+    "category": "customer-reception",
+    "english": "We've arranged a factory tour in the afternoon so you can see our production line.",
+    "chinese": "下午安排了工厂参观，您可以看一下产线。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "factory tour",
+      "arrangement"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "We've arranged ______ so you can ______."
+  },
+  {
+    "id": "phrase-reception-007",
+    "category": "customer-reception",
+    "english": "Feel free to connect to the guest Wi-Fi. The password is on the card.",
+    "chinese": "可以连接访客 Wi-Fi，密码在卡片上。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "Wi-Fi",
+      "hospitality"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Feel free to ______."
+  },
+  {
+    "id": "phrase-reception-008",
+    "category": "customer-reception",
+    "english": "If you need anything during the visit, just let me know.",
+    "chinese": "参观期间有什么需要，随时告诉我。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "hospitality",
+      "support"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "If you need ______, just let me know."
+  },
+  {
+    "id": "phrase-company-001",
+    "category": "company-team-introduction",
+    "english": "We specialize in wearable device design and manufacturing.",
+    "chinese": "我们专注于穿戴类电子产品的设计和制造。",
+    "scenario": "scenario-company-intro",
+    "tags": [
+      "company intro",
+      "specialization"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "We specialize in ______."
+  },
+  {
+    "id": "phrase-company-002",
+    "category": "company-team-introduction",
+    "english": "Our main product categories include smartwatches, fitness trackers, and smart bands.",
+    "chinese": "我们的主要产品线包括智能手表、健身追踪器和智能手环。",
+    "scenario": "scenario-company-intro",
+    "tags": [
+      "product line",
+      "wearable"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Our main product categories include ______."
+  },
+  {
+    "id": "phrase-company-003",
+    "category": "company-team-introduction",
+    "english": "I'll be your main point of contact throughout the project.",
+    "chinese": "整个项目期间我是您的主要对接人。",
+    "scenario": "scenario-company-intro",
+    "tags": [
+      "contact",
+      "role"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "I'll be your main point of contact for ______."
+  },
+  {
+    "id": "phrase-company-004",
+    "category": "company-team-introduction",
+    "english": "We've delivered more than ten wearable projects to markets in Europe and North America.",
+    "chinese": "我们已经向欧美市场交付了十多个穿戴类项目。",
+    "scenario": "scenario-company-intro",
+    "tags": [
+      "experience",
+      "track record"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We've delivered ______ projects to ______."
+  },
+  {
+    "id": "phrase-company-005",
+    "category": "company-team-introduction",
+    "english": "We assign a dedicated team to each project, so you're not sharing resources with other clients.",
+    "chinese": "我们为每个项目分配专属团队，不会与其他客户共享资源。",
+    "scenario": "scenario-company-intro",
+    "tags": [
+      "team",
+      "dedicated",
+      "resource"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We assign a dedicated team to ______."
+  },
+  {
+    "id": "phrase-company-006",
+    "category": "company-team-introduction",
+    "english": "For technical discussions, our lead engineer will be heavily involved.",
+    "chinese": "技术讨论方面，我们的主管工程师会深度参与。",
+    "scenario": "scenario-company-intro",
+    "tags": [
+      "technical",
+      "engineer",
+      "team"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "For ______, our ______ will be heavily involved."
+  },
+  {
+    "id": "phrase-lab-001",
+    "category": "lab-testing-introduction",
+    "english": "Let me walk you through our testing facilities.",
+    "chinese": "我带您看一下我们的测试设备。",
+    "scenario": "scenario-lab-testing",
+    "tags": [
+      "lab tour",
+      "facilities"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Let me walk you through ______."
+  },
+  {
+    "id": "phrase-lab-002",
+    "category": "lab-testing-introduction",
+    "english": "We run a full set of reliability tests for every wearable project.",
+    "chinese": "每个穿戴项目我们都会跑一遍完整的可靠性测试。",
+    "scenario": "scenario-lab-testing",
+    "tags": [
+      "reliability",
+      "testing"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We run a full set of ______ for every ______."
+  },
+  {
+    "id": "phrase-lab-003",
+    "category": "lab-testing-introduction",
+    "english": "For smartwatches, water resistance testing is one of the most critical items.",
+    "chinese": "对智能手表来说，防水测试是最关键的测试项之一。",
+    "scenario": "scenario-lab-testing",
+    "tags": [
+      "waterproof",
+      "smartwatch",
+      "critical"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "For ______, ______ is one of the most critical items."
+  },
+  {
+    "id": "phrase-lab-004",
+    "category": "lab-testing-introduction",
+    "english": "We test to IP68 or 5ATM, depending on the product specification.",
+    "chinese": "我们测试到 IP68 或 5ATM，具体看产品规格。",
+    "scenario": "scenario-lab-testing",
+    "tags": [
+      "IP rating",
+      "waterproof",
+      "spec"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We test to ______, depending on the product specification."
+  },
+  {
+    "id": "phrase-lab-005",
+    "category": "lab-testing-introduction",
+    "english": "Most reliability tests we do in-house, but certification tests go to third-party labs.",
+    "chinese": "大部分可靠性测试我们在内部完成，但认证测试会送第三方实验室。",
+    "scenario": "scenario-lab-testing",
+    "tags": [
+      "in-house",
+      "third-party",
+      "certification"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "Most ______ we do in-house, but ______ go to third-party labs."
+  },
+  {
+    "id": "phrase-lab-006",
+    "category": "lab-testing-introduction",
+    "english": "If any test fails, we'll flag it immediately and share our corrective action plan.",
+    "chinese": "如果有任何测试未通过，我们会立刻标出并提供改进方案。",
+    "scenario": "scenario-lab-testing",
+    "tags": [
+      "test failure",
+      "transparency",
+      "action"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "If ______, we'll flag it immediately and ______."
+  },
+  {
+    "id": "phrase-progress-001",
+    "category": "project-status-update",
+    "english": "Here's a quick update on the project status.",
+    "chinese": "这是项目状态的简要更新。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "update",
+      "status",
+      "opening"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Here's a quick update on ______."
+  },
+  {
+    "id": "phrase-progress-002",
+    "category": "project-status-update",
+    "english": "We are currently at the EVT phase and progressing as planned.",
+    "chinese": "我们目前处于 EVT 阶段，按计划推进中。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "phase",
+      "EVT",
+      "status"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "We are currently at ______ and progressing as planned."
+  },
+  {
+    "id": "phrase-progress-003",
+    "category": "project-status-update",
+    "english": "We are on track for the DVT sample shipment by the end of this month.",
+    "chinese": "我们在按计划推进，本月末发 DVT 样品。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "on track",
+      "DVT",
+      "sample"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "We are on track for ______ by ______."
+  },
+  {
+    "id": "phrase-progress-004",
+    "category": "project-status-update",
+    "english": "There's one item I want to flag. The display supplier had a minor delay last week.",
+    "chinese": "有一项需要提醒。显示屏供应商上周有轻微延迟。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "flag",
+      "risk",
+      "delay"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "There's one item I want to flag: ______."
+  },
+  {
+    "id": "phrase-progress-005",
+    "category": "project-status-update",
+    "english": "The good news is that our team has adjusted other tasks in parallel, so the overall timeline is not affected.",
+    "chinese": "好消息是我们团队已经并行调整了其他任务，总体时间不受影响。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "good news",
+      "adjustment",
+      "timeline"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "The good news is that ______, so the overall timeline is not affected."
+  },
+  {
+    "id": "phrase-progress-006",
+    "category": "project-status-update",
+    "english": "We expect to complete this phase by next Friday.",
+    "chinese": "我们预计下周五前完成这个阶段。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "deadline",
+      "completion"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "We expect to ______ by ______."
+  },
+  {
+    "id": "phrase-progress-007",
+    "category": "project-status-update",
+    "english": "Let me know if you'd like a deeper dive into any specific area.",
+    "chinese": "如果需要对某个方面深入了解，随时告诉我。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "detail",
+      "follow-up"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "Let me know if you'd like ______."
+  },
+  {
+    "id": "phrase-issue-001",
+    "category": "sample-issue-explanation",
+    "english": "Thank you for flagging this. We take it seriously.",
+    "chinese": "感谢您指出这个问题，我们非常重视。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "acknowledgment",
+      "seriousness"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Thank you for flagging this. We ______."
+  },
+  {
+    "id": "phrase-issue-002",
+    "category": "sample-issue-explanation",
+    "english": "Our engineering team has started investigating the root cause.",
+    "chinese": "我们的工程团队已经开始排查根本原因。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "investigation",
+      "root cause",
+      "action"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "Our ______ team has started investigating ______."
+  },
+  {
+    "id": "phrase-issue-003",
+    "category": "sample-issue-explanation",
+    "english": "We've identified the root cause and are working on the fix.",
+    "chinese": "我们已经找到了根本原因，正在修复。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "root cause",
+      "fix",
+      "resolution"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We've identified the root cause and are ______."
+  },
+  {
+    "id": "phrase-issue-004",
+    "category": "sample-issue-explanation",
+    "english": "The issue was traced to the antenna placement — there was interference from the metal case.",
+    "chinese": "问题追踪到天线摆放位置——金属表壳产生了干扰。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "root cause",
+      "antenna",
+      "interference"
+    ],
+    "difficulty": "advanced",
+    "reusablePattern": "The issue was traced to ______."
+  },
+  {
+    "id": "phrase-issue-005",
+    "category": "sample-issue-explanation",
+    "english": "We've added this test case to our internal checklist so it won't happen again.",
+    "chinese": "我们已把这个测试用例加到内部检查清单里，避免再发生。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "prevention",
+      "checklist",
+      "lesson learned"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We've added this to our ______ so it won't happen again."
+  },
+  {
+    "id": "phrase-issue-006",
+    "category": "sample-issue-explanation",
+    "english": "The updated samples will be ready to ship by next Friday.",
+    "chinese": "更新后的样品将在下周五前准备好寄出。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "updated sample",
+      "shipment",
+      "deadline"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "The updated ______ will be ready to ship by ______."
+  },
+  {
+    "id": "phrase-change-001",
+    "category": "requirement-change",
+    "english": "Thanks for sharing this. Let me look into the impact and get back to you.",
+    "chinese": "感谢提出这个，我先评估一下影响然后回复您。",
+    "scenario": "scenario-requirement-change",
+    "tags": [
+      "acknowledgment",
+      "assessment",
+      "follow-up"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Thanks for sharing this. Let me ______ and get back to you."
+  },
+  {
+    "id": "phrase-change-002",
+    "category": "requirement-change",
+    "english": "This change is technically possible, but it will have some impact on the timeline and cost.",
+    "chinese": "这个变更技术上可行，但会对时间和成本有一定影响。",
+    "scenario": "scenario-requirement-change",
+    "tags": [
+      "feasibility",
+      "impact",
+      "balanced"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "This change is technically possible, but it will affect ______."
+  },
+  {
+    "id": "phrase-change-003",
+    "category": "requirement-change",
+    "english": "Changing the strap material would add about ten days to the tooling schedule.",
+    "chinese": "更换表带材料会给模具排期增加约十天。",
+    "scenario": "scenario-requirement-change",
+    "tags": [
+      "impact",
+      "timeline",
+      "tooling"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "Changing ______ would add about ______ to the ______."
+  },
+  {
+    "id": "phrase-change-004",
+    "category": "requirement-change",
+    "english": "We could consider a phased approach — launch with the current spec first, then introduce the change later.",
+    "chinese": "我们可以考虑分阶段推进——先用当前规格上市，之后再引入变更。",
+    "scenario": "scenario-requirement-change",
+    "tags": [
+      "alternative",
+      "phased",
+      "compromise"
+    ],
+    "difficulty": "advanced",
+    "reusablePattern": "We could consider a phased approach — ______ first, then ______."
+  },
+  {
+    "id": "phrase-change-005",
+    "category": "requirement-change",
+    "english": "I want to make sure you have all the information before making a decision.",
+    "chinese": "我希望您在决策前掌握所有信息。",
+    "scenario": "scenario-requirement-change",
+    "tags": [
+      "transparency",
+      "decision",
+      "support"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "I want to make sure you have ______ before ______."
+  },
+  {
+    "id": "phrase-change-006",
+    "category": "requirement-change",
+    "english": "If timeline is the priority, I'd suggest we keep the current spec and plan the change for the next model.",
+    "chinese": "如果时间优先，我建议保持当前规格，把这个改动放到下一代产品。",
+    "scenario": "scenario-requirement-change",
+    "tags": [
+      "priority",
+      "suggestion",
+      "trade-off"
+    ],
+    "difficulty": "advanced",
+    "reusablePattern": "If ______ is the priority, I'd suggest we ______."
+  },
+  {
+    "id": "phrase-delay-001",
+    "category": "schedule-delay-risk",
+    "english": "I need to let you know about a potential delay.",
+    "chinese": "我需要跟您同步一个可能的延迟。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "notification",
+      "delay",
+      "transparency"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "I need to let you know about ______."
+  },
+  {
+    "id": "phrase-delay-002",
+    "category": "schedule-delay-risk",
+    "english": "I wanted to give you a heads-up as early as possible.",
+    "chinese": "我想尽早跟您打个招呼。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "early notice",
+      "proactive"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "I wanted to give you a heads-up about ______."
+  },
+  {
+    "id": "phrase-delay-003",
+    "category": "schedule-delay-risk",
+    "english": "We rejected the batch rather than risk using subpar materials in your product.",
+    "chinese": "我们拒收了这批物料，而不是冒险在您的产品中使用不合格材料。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "quality",
+      "decision",
+      "integrity"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We ______ rather than risk ______."
+  },
+  {
+    "id": "phrase-delay-004",
+    "category": "schedule-delay-risk",
+    "english": "We've already sourced replacement materials from our backup supplier.",
+    "chinese": "我们已经从备份供应商那里采购了替代材料。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "action",
+      "solution",
+      "supplier"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We've already sourced ______ from ______."
+  },
+  {
+    "id": "phrase-delay-005",
+    "category": "schedule-delay-risk",
+    "english": "I'd rather be transparent about a two-week delay now than ship something that doesn't meet our standards.",
+    "chinese": "我宁愿现在坦白有两周延迟，也不愿发出不符合标准的产品。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "transparency",
+      "quality",
+      "integrity"
+    ],
+    "difficulty": "advanced",
+    "reusablePattern": "I'd rather be transparent about ______ than ______."
+  },
+  {
+    "id": "phrase-delay-006",
+    "category": "schedule-delay-risk",
+    "english": "If anything changes, you'll hear from me the same day.",
+    "chinese": "任何变化，当天通知您。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "commitment",
+      "communication",
+      "trust"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "If anything changes, you'll hear from me ______."
+  },
+  {
+    "id": "phrase-mp-001",
+    "category": "mass-production-delivery",
+    "english": "We're ready to move into mass production. All quality gates have been passed.",
+    "chinese": "我们已准备好进入量产，所有质量关卡已通过。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "MP",
+      "ready",
+      "quality gate"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "We're ready to ______. All ______ have been ______."
+  },
+  {
+    "id": "phrase-mp-002",
+    "category": "mass-production-delivery",
+    "english": "We'll start with a pilot run of 500 units to confirm the line is stable.",
+    "chinese": "我们会先做 500 台的试产来确认产线稳定性。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "pilot run",
+      "stability",
+      "ramp-up"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We'll start with a pilot run of ______ units to ______."
+  },
+  {
+    "id": "phrase-mp-003",
+    "category": "mass-production-delivery",
+    "english": "Our full-capacity daily output is around 5,000 units, depending on yield.",
+    "chinese": "满产状态下日产能约 5,000 台，具体视良率而定。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "capacity",
+      "yield",
+      "output"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "Our full-capacity daily output is around ______, depending on ______."
+  },
+  {
+    "id": "phrase-mp-004",
+    "category": "mass-production-delivery",
+    "english": "The first shipment is scheduled for June 15th, with approximately 5,000 units.",
+    "chinese": "首批出货安排在 6 月 15 日，约 5,000 台。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "shipment",
+      "schedule",
+      "quantity"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "The first shipment is scheduled for ______, with approximately ______ units."
+  },
+  {
+    "id": "phrase-mp-005",
+    "category": "mass-production-delivery",
+    "english": "We can split the first shipment into two batches if that helps your logistics.",
+    "chinese": "如果方便你们的物流，我们可以把首批拆成两批出货。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "split shipment",
+      "logistics",
+      "flexibility"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We can ______ if that helps your ______."
+  },
+  {
+    "id": "phrase-mp-006",
+    "category": "mass-production-delivery",
+    "english": "For any defect found after shipment, we provide a failure analysis report within five working days.",
+    "chinese": "对于出货后发现的问题，我们在五个工作日内提供失效分析报告。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "after-sales",
+      "failure analysis",
+      "commitment"
+    ],
+    "difficulty": "advanced",
+    "reusablePattern": "For any ______, we provide ______ within ______."
+  },
+  {
+    "id": "phrase-mp-007",
+    "category": "mass-production-delivery",
+    "english": "We'll share weekly yield and inspection data so you can track quality in real time.",
+    "chinese": "我们会每周共享良率和检验数据，方便你实时跟踪质量。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "transparency",
+      "data",
+      "quality"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We'll share ______ so you can ______."
+  },
+  {
+    "id": "phrase-buffer-001",
+    "category": "customer-reception",
+    "english": "Let me clarify that before we move on.",
+    "chinese": "在继续之前让我澄清一下。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "buffer",
+      "clarify",
+      "spoken"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Let me clarify ______ before we move on."
+  },
+  {
+    "id": "phrase-buffer-002",
+    "category": "sample-issue-explanation",
+    "english": "I understand your concern. Let me walk you through what we found.",
+    "chinese": "理解你的担忧。让我说明一下我们发现的情况。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "buffer",
+      "empathy",
+      "spoken"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "I understand your concern. Let me walk you through ______."
+  },
+  {
+    "id": "phrase-buffer-003",
+    "category": "schedule-delay-risk",
+    "english": "I want to be transparent about the risk here.",
+    "chinese": "关于这里的风险，我想坦诚说明。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "transparency",
+      "risk",
+      "spoken"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "I want to be transparent about ______."
+  },
+  {
+    "id": "phrase-buffer-004",
+    "category": "requirement-change",
+    "english": "That is a fair point. Let me check with the team and get back to you.",
+    "chinese": "这点说得对。让我和团队确认后回复你。",
+    "scenario": "scenario-requirement-change",
+    "tags": [
+      "buffer",
+      "acknowledgment",
+      "spoken"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "That is a fair point. Let me ______."
+  },
+  {
+    "id": "phrase-risk-001",
+    "category": "schedule-delay-risk",
+    "english": "The main risk is related to component lead time.",
+    "chinese": "主要风险与元器件交期有关。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "risk",
+      "component",
+      "lead-time"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "The main risk is related to ______."
+  },
+  {
+    "id": "phrase-risk-002",
+    "category": "schedule-delay-risk",
+    "english": "We are preparing a mitigation plan and will share it by tomorrow.",
+    "chinese": "我们正在准备缓解方案，明天前发给你。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "mitigation",
+      "plan",
+      "action"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We are preparing ______ and will share it by ______."
+  },
+  {
+    "id": "phrase-quality-001",
+    "category": "sample-issue-explanation",
+    "english": "We are still verifying the root cause.",
+    "chinese": "我们仍在验证根本原因。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "root-cause",
+      "verification",
+      "quality"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We are still verifying ______."
+  },
+  {
+    "id": "phrase-quality-002",
+    "category": "sample-issue-explanation",
+    "english": "The corrective action will be validated in the next build.",
+    "chinese": "纠正措施将在下一版build中验证。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "corrective-action",
+      "validation",
+      "build"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "The corrective action will be validated in ______."
+  },
+  {
+    "id": "phrase-delivery-001",
+    "category": "mass-production-delivery",
+    "english": "We will confirm the updated timeline after the test result is available.",
+    "chinese": "测试结果出来后会确认更新的时间线。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "timeline",
+      "test",
+      "confirm"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We will confirm ______ after ______."
+  },
+  {
+    "id": "phrase-delivery-002",
+    "category": "mass-production-delivery",
+    "english": "We do not want to overpromise before validation is complete.",
+    "chinese": "在验证完成前我们不想过度承诺。",
+    "scenario": "scenario-mass-production",
+    "tags": [
+      "transparency",
+      "validation",
+      "promise"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We do not want to overpromise before ______."
+  },
+  {
+    "id": "phrase-spoken-001",
+    "category": "customer-reception",
+    "english": "The short answer is yes, but there is one condition.",
+    "chinese": "简短回答是可以，但有一个条件。",
+    "scenario": "scenario-customer-visit",
+    "tags": [
+      "spoken",
+      "buffer",
+      "clarify"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "The short answer is ______, but ______."
+  },
+  {
+    "id": "phrase-spoken-002",
+    "category": "project-status-update",
+    "english": "Here is where we stand right now.",
+    "chinese": "这是我们目前的进展。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "spoken",
+      "status",
+      "update"
+    ],
+    "difficulty": "beginner",
+    "reusablePattern": "Here is where we stand ______."
+  },
+  {
+    "id": "phrase-spoken-003",
+    "category": "sample-issue-explanation",
+    "english": "We are on top of this issue.",
+    "chinese": "这个问题我们正在全力处理。",
+    "scenario": "scenario-sample-issue",
+    "tags": [
+      "spoken",
+      "confidence",
+      "assurance"
+    ],
+    "difficulty": "intermediate",
+    "reusablePattern": "We are on top of ______."
+  },
+  {
+    "id": "phrase-coach-001",
+    "category": "project-status-update",
+    "english": "Rather than giving you a vague estimate, let me check and confirm by end of day.",
+    "chinese": "与其给你一个模糊的估计，不如让我确认后今天内回复。",
+    "scenario": "scenario-progress-report",
+    "tags": [
+      "spoken",
+      "professional",
+      "precision"
+    ],
+    "difficulty": "advanced",
+    "reusablePattern": "Rather than ______, let me ______."
+  },
+  {
+    "id": "phrase-coach-002",
+    "category": "schedule-delay-risk",
+    "english": "This is not the update I wanted to give, but I owe you full transparency.",
+    "chinese": "这不是我想给的更新，但我必须对你坦诚。",
+    "scenario": "scenario-schedule-delay",
+    "tags": [
+      "transparency",
+      "empathy",
+      "spoken"
+    ],
+    "difficulty": "advanced",
+    "reusablePattern": "This is not the update I wanted to give, but ______."
+  }
+]
