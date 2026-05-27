@@ -1,4 +1,4 @@
-﻿services:
+services:
   - type: web
     name: wpec
     runtime: node
@@ -8,6 +8,8 @@
     envVars:
       - key: NODE_ENV
         value: production
+      - key: VITE_AI_MODE
+        value: api
       - key: AI_API_KEY
         sync: false
       - key: AI_BASE_URL
@@ -16,5 +18,3 @@
         value: mimo-v2.5-pro
       - key: AI_AUTH_HEADER
         value: api-key
-      - key: VITE_AI_MODE
-        value: api
