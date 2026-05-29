@@ -1,4 +1,4 @@
-/**
+﻿/**
  * AI Client — OpenAI-compatible Provider（v1.9.3 通用兼容层）
  *
  * 支持环境变量（优先级 AI_* > MIMO_*）：
@@ -304,7 +304,7 @@ ${INDUSTRY_CONTEXT}
 Evaluate: grammar, naturalness, PM professionalism, customer tone, key vocabulary.
 
 Return ONLY this JSON (no markdown, no code block, no extra text):
-{"overallComment":"≤80 Chinese chars","improvedAnswer":"natural professional English rewrite","keyImprovements":["Chinese tip 1","Chinese tip 2"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars"}`;
+{"overallComment":"≤80 Chinese chars","improvedAnswer":"natural professional English rewrite","keyImprovements":["Chinese tip 1","Chinese tip 2"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars","customerRisk":"≤60 Chinese chars: what misunderstanding or concern the customer may have","speakableVersion":"a more natural spoken English version the PM can say directly","nextReplyStrategy":"≤60 Chinese chars: how to answer the next customer follow-up"}`;
 
 const DETAILED_FEEDBACK_SYSTEM = `You are an English coach for PMs in wearable consumer electronics.
 ${INDUSTRY_CONTEXT}
@@ -317,7 +317,7 @@ Evaluate on these dimensions:
 5. Key Vocabulary — uses industry terms (EVT, pilot run, BOM, yield rate, etc.)
 
 Return ONLY this JSON (no markdown, no code block, no extra text):
-{"overallComment":"≤80 Chinese chars overall assessment","improvedAnswer":"natural professional rewrite","keyImprovements":["Chinese tip 1","Chinese tip 2","Chinese tip 3","Chinese tip 4"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars","grammarNotes":["specific grammar fix"],"naturalExpressionNotes":["how to sound more natural"],"pmCommunicationNotes":["how to improve PM communication"],"customerToneNotes":["tone adjustment suggestion"],"keyVocabulary":["useful industry term 1","useful industry term 2"]}`;
+{"overallComment":"≤80 Chinese chars overall assessment","improvedAnswer":"natural professional rewrite","keyImprovements":["Chinese tip 1","Chinese tip 2","Chinese tip 3","Chinese tip 4"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars","customerRisk":"≤60 Chinese chars: what misunderstanding or concern the customer may have","speakableVersion":"a more natural spoken English version the PM can say directly","nextReplyStrategy":"≤60 Chinese chars: how to answer the next customer follow-up","grammarNotes":["specific grammar fix"],"naturalExpressionNotes":["how to sound more natural"],"pmCommunicationNotes":["how to improve PM communication"],"customerToneNotes":["tone adjustment suggestion"],"keyVocabulary":["useful industry term 1","useful industry term 2"]}`;
 
 export async function generateFeedback(
   prompt: string,
@@ -328,7 +328,10 @@ export async function generateFeedback(
   improvedAnswer: string;
   keyImprovements: string[];
   usefulPhrase: string;
-  followUpSuggestion: string;
+  customerRisk?: string;
+    speakableVersion?: string;
+    nextReplyStrategy?: string;
+    followUpSuggestion: string;
   grammarNotes?: string[];
   naturalExpressionNotes?: string[];
   pmCommunicationNotes?: string[];
@@ -355,6 +358,9 @@ export async function generateFeedback(
       : ['使用缩写和口语化表达让英语更自然', '补充具体项目细节和数据', '保持主动沟通的语气'],
     usefulPhrase: (parsed.usefulPhrase as string) || 'Let me provide you with an update on the current status.',
     followUpSuggestion: (parsed.followUpSuggestion as string) || '建议继续练习此场景，重点关注自然度和专业术语使用。',
+      customerRisk: (parsed.customerRisk as string) || '',
+      speakableVersion: (parsed.speakableVersion as string) || '',
+      nextReplyStrategy: (parsed.nextReplyStrategy as string) || '',
   };
 
   if (mode === 'detailed') {
@@ -459,3 +465,4 @@ function clampScore(value: unknown): number {
   if (typeof value !== 'number' || isNaN(value)) return 0;
   return Math.max(0, Math.min(100, Math.round(value)));
 }
+

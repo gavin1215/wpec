@@ -1,13 +1,81 @@
-import { TrainingRecord, Phrase, PersistedPlan, PlanItem, CoachInsightOutput, CoachInsightCache } from '../types';
+﻿import { TrainingRecord, Phrase, PersistedPlan, PlanItem, CoachInsightOutput, CoachInsightCache, TrialFeedback } from '../types';
 
 export const WPEC_STORAGE_KEYS = {
   savedPhrases: 'wpec_saved_phrases',
   trainingRecords: 'wpec_training_records',
   currentPlan: 'wpec_current_training_plan',
   coachInsight: 'wpec_coach_insight',
+  trialState: 'wpec_trial_state',
+  trialFeedback: 'wpec_trial_feedback',
 };
 
 const STORAGE_KEYS = WPEC_STORAGE_KEYS;
+
+// ---- Trial state ----
+
+export interface TrialState {
+  started: boolean;
+  startedAt?: string;
+  completedScenarios: string[];
+}
+
+export function getTrialState(): TrialState {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.trialState);
+    return raw ? JSON.parse(raw) : { started: false, completedScenarios: [] };
+  } catch {
+    return { started: false, completedScenarios: [] };
+  }
+}
+
+export function markTrialStarted(): void {
+  const state = getTrialState();
+  if (state.started) return;
+  localStorage.setItem(STORAGE_KEYS.trialState, JSON.stringify({
+    started: true,
+    startedAt: new Date().toISOString(),
+    completedScenarios: [],
+  }));
+}
+
+export function markTrialScenarioCompleted(scenarioId: string): void {
+  const state = getTrialState();
+  if (!state.completedScenarios.includes(scenarioId)) {
+    state.completedScenarios.push(scenarioId);
+    localStorage.setItem(STORAGE_KEYS.trialState, JSON.stringify(state));
+  }
+}
+
+export function isTrialStarted(): boolean {
+  return getTrialState().started;
+}
+
+export function hasTrialData(): boolean {
+  return localStorage.getItem(STORAGE_KEYS.trialState) !== null;
+}
+
+// ---- Trial feedback ----
+
+export function getTrialFeedback(): TrialFeedback[] {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.trialFeedback);
+    return raw ? JSON.parse(raw) : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveTrialFeedback(feedback: TrialFeedback): void {
+  const existing = getTrialFeedback();
+  existing.push(feedback);
+  localStorage.setItem(STORAGE_KEYS.trialFeedback, JSON.stringify(existing));
+}
+
+export function hasTrialFeedback(): boolean {
+  return getTrialFeedback().length > 0;
+}
+
+// ---- Saved phrases ----
 
 export function getSavedPhrases(): Phrase[] {
   try {

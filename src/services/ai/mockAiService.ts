@@ -1,4 +1,4 @@
-import {
+﻿import {
   AiService,
   GenerateQuestionInput,
   GenerateFeedbackInput,
@@ -57,6 +57,9 @@ export const mockAiService: AiService = {
         : template.improvements,
       usefulPhrase,
       followUpSuggestion: template.recommendedPractice,
+      customerRisk: '客户可能担心交期或质量风险，需要给出具体数据和时间承诺。',
+      speakableVersion: improvedAnswer,
+      nextReplyStrategy: '准备具体的下一步计划、责任人和时间节点。',
     };
 
     if (mode !== 'concise') {
@@ -111,3 +114,4 @@ export const mockAiService: AiService = {
     };
   },
 };
+

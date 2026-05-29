@@ -1,4 +1,4 @@
-import { Scenario, CustomerRole, TurnRecord, InputMethod, SpokenReview } from '../../types';
+﻿import { Scenario, CustomerRole, TurnRecord, InputMethod, SpokenReview } from '../../types';
 
 // ---- AI 服务输入类型 ----
 
@@ -34,6 +34,9 @@ export interface GenerateFeedbackOutput {
   pmCommunicationNotes?: string[];
   customerToneNotes?: string[];
   keyVocabulary?: string[];
+  customerRisk?: string;
+  speakableVersion?: string;
+  nextReplyStrategy?: string;
   // v0.7: spoken review (voice/mixed only)
   spokenReview?: SpokenReview;
 }
@@ -80,3 +83,4 @@ export interface AiService {
   generateTrainingSummary(input: GenerateSummaryInput): Promise<GenerateSummaryOutput>;
   generateCoachInsight(input: GenerateCoachInsightInput): Promise<CoachInsightOutput>;
 }
+

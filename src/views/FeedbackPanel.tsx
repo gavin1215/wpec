@@ -1,4 +1,4 @@
-import { AnswerRecord, Scenario, Phrase } from '../types';
+﻿import { AnswerRecord, Scenario, Phrase } from '../types';
 import { GenerateFeedbackOutput } from '../services/ai/types';
 import { saveUsefulPhrase, saveSpokenPhrase, isPhraseSaved } from '../utils/storage';
 import { getAiStatus } from '../services/ai/aiService';
@@ -302,9 +302,37 @@ export default function FeedbackPanel({ answer, scenarioId, currentRound, totalR
           </>
         )}
 
+        {(displayFeedback?.customerRisk || displayFeedback?.speakableVersion || displayFeedback?.nextReplyStrategy) && (
+          <>
+            <hr className="feedback-divider" />
+
+            {displayFeedback.customerRisk && (
+              <div className="feedback-section">
+                <div className="feedback-label" style={{ color: '#dc2626' }}>客户侧潜在风险</div>
+                <p className="text-slate-700 text-sm">{displayFeedback.customerRisk}</p>
+              </div>
+            )}
+
+            {displayFeedback.speakableVersion && (
+              <div className="feedback-section">
+                <div className="feedback-label" style={{ color: '#7c3aed' }}>更自然的口头表达</div>
+                <p className="text-slate-800 font-medium text-sm">{displayFeedback.speakableVersion}</p>
+              </div>
+            )}
+
+            {displayFeedback.nextReplyStrategy && (
+              <div className="feedback-section">
+                <div className="feedback-label" style={{ color: '#0891b2' }}>下一轮应答策略</div>
+                <p className="text-slate-700 text-sm">{displayFeedback.nextReplyStrategy}</p>
+              </div>
+            )}
+          </>
+        )}
+
         <hr className="feedback-divider" />
 
         {/* Useful Phrase + Save Button */}
+
         <div className="feedback-section">
           <div className="flex items-center justify-between mb-1">
             <div className="feedback-label" style={{ color: '#16a34a' }}>可复用句型</div>
@@ -348,3 +376,4 @@ export default function FeedbackPanel({ answer, scenarioId, currentRound, totalR
     </div>
   );
 }
+

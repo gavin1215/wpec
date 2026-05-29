@@ -1,4 +1,4 @@
-// 场景
+﻿// 场景
 export interface Scenario {
   id: string;
   title: string;
@@ -111,6 +111,27 @@ export interface CoachInsightCache {
   data: CoachInsightOutput;
 }
 
+// v1.16: trial feedback
+export interface TrialFeedback {
+  id: string;
+  submittedAt: string;
+  scenarioRealistic: number;     // 1-5
+  feedbackUseful: number;        // 1-5
+  mostValuableFeature: string;
+  confusingParts: string;
+  wouldUseWeekly: boolean;
+  freeComment: string;
+}
+
+// v1.16: trial notes export
+export interface TrialNotesExport {
+  exportedAt: string;
+  trialFeedback: TrialFeedback[];
+  trainingCount: number;
+  completedScenarios: string[];
+  savedPhrasesCount: number;
+}
+
 // v1.5: data export
 export interface WpecExportData {
   metadata: {
@@ -124,6 +145,7 @@ export interface WpecExportData {
     savedPhrases: Phrase[];
     currentPlan?: PersistedPlan | null;
     coachInsightCache?: CoachInsightCache | null;
+    trialFeedback?: TrialFeedback[];
   };
 }
 

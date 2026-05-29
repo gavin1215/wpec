@@ -1,6 +1,6 @@
-import { AnswerRecord, Scenario, CustomerRole, TrainingRecord, TrainingContext } from '../types';
+﻿import { AnswerRecord, Scenario, CustomerRole, TrainingRecord, TrainingContext } from '../types';
 import { GenerateSummaryOutput } from '../services/ai/types';
-import { saveTrainingRecord, savePhrase, isPhraseSaved } from '../utils/storage';
+import { saveTrainingRecord, savePhrase, isPhraseSaved, markTrialScenarioCompleted } from '../utils/storage';
 import { getAiStatus } from '../services/ai/aiService';
 import { aiService } from '../services/ai/aiService';
 import { useState, useEffect } from 'react';
@@ -118,6 +118,7 @@ export default function TrainingSummary({ scenarioId, roleId, answers, onHome, o
       },
     };
     saveTrainingRecord(record);
+    markTrialScenarioCompleted(scenarioId);
     setRecordSaved(true);
   };
 
@@ -339,3 +340,4 @@ export default function TrainingSummary({ scenarioId, roleId, answers, onHome, o
     </div>
   );
 }
+

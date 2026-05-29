@@ -1,5 +1,6 @@
-import { WpecExportData } from '../types';
-import { WPEC_STORAGE_KEYS } from './storage';
+﻿import { WpecExportData } from '../types';
+import type { TrialNotesExport } from '../types';
+import { WPEC_STORAGE_KEYS, getTrialFeedback, getTrialState, getTrainingRecords, getSavedPhrases } from './storage';
 
 export function exportAllData(): WpecExportData {
   const read = (key: string) => {
@@ -18,6 +19,7 @@ export function exportAllData(): WpecExportData {
       savedPhrases: read(WPEC_STORAGE_KEYS.savedPhrases) || [],
       currentPlan: read(WPEC_STORAGE_KEYS.currentPlan),
       coachInsightCache: read(WPEC_STORAGE_KEYS.coachInsight),
+      trialFeedback: read(WPEC_STORAGE_KEYS.trialFeedback) || [],
     },
   };
 }
@@ -71,10 +73,43 @@ export function importFromJson(jsonString: string): { success: boolean; error?: 
     if (d.data.coachInsightCache) {
       localStorage.setItem(WPEC_STORAGE_KEYS.coachInsight, JSON.stringify(d.data.coachInsightCache));
     }
+    if (d.data.trialFeedback) {
+      localStorage.setItem(WPEC_STORAGE_KEYS.trialFeedback, JSON.stringify(d.data.trialFeedback));
+    }
     return { success: true };
   } catch (e) {
     return { success: false, error: `写入 localStorage 失败: ${e instanceof Error ? e.message : 'unknown'}` };
   }
+}
+
+export function exportTrialNotes(): TrialNotesExport | null {
+  const feedback = getTrialFeedback();
+  const trialState = getTrialState();
+  if (feedback.length === 0 && !trialState.started) return null;
+
+  const records = getTrainingRecords();
+  const phrases = getSavedPhrases();
+
+  return {
+    exportedAt: new Date().toISOString(),
+    trialFeedback: feedback,
+    trainingCount: records.length,
+    completedScenarios: trialState.completedScenarios,
+    savedPhrasesCount: phrases.length,
+  };
+}
+
+export function downloadTrialNotes(): void {
+  const data = exportTrialNotes();
+  if (!data) return;
+  const date = new Date().toISOString().slice(0, 10);
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `wpec-trial-notes-${date}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
 }
 
 export function clearAllWpecData(): void {

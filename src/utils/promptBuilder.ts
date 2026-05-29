@@ -1,4 +1,4 @@
-import { Scenario, CustomerRole, TurnRecord } from '../types';
+﻿import { Scenario, CustomerRole, TurnRecord } from '../types';
 import { FeedbackMode } from '../services/ai/types';
 
 const INDUSTRY_CONTEXT = `Industry context: The PM works at an ODM factory making wearable consumer electronics (smartwatches, smart bands, fitness trackers). Relevant terminology: EVT/DVT/PVT, root cause, firmware, hardware, reliability test, yield rate, pilot run, corrective action, ODM/OEM, BOM cost, lead time, mass production, quality gate, IP68/5ATM, certification, benchmark, verification, milestone, sampling, defect rate, delivery schedule.`;
@@ -108,8 +108,8 @@ Customer communication style: ${customerRole.tone}
 `;
 
   const modeSuffix = mode === 'concise'
-    ? `\nReturn ONLY this JSON (no markdown): {"overallComment":"≤80 Chinese chars","improvedAnswer":"natural English rewrite","keyImprovements":["Chinese tip 1","Chinese tip 2"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars"}`
-    : `\nReturn ONLY this JSON (no markdown): {"overallComment":"≤80 Chinese chars","improvedAnswer":"natural professional English","keyImprovements":["tip 1","tip 2","tip 3","tip 4"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars","grammarNotes":["..."],"naturalExpressionNotes":["..."],"pmCommunicationNotes":["..."],"customerToneNotes":["..."],"keyVocabulary":["term1","term2"]}`;
+    ? `\nReturn ONLY this JSON (no markdown): {"overallComment":"≤80 Chinese chars","improvedAnswer":"natural English rewrite","keyImprovements":["Chinese tip 1","Chinese tip 2"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars","customerRisk":"≤60 Chinese chars: what misunderstanding or concern the customer may have","speakableVersion":"a more natural spoken English version the PM can say directly","nextReplyStrategy":"≤60 Chinese chars: how to answer the next customer follow-up"}`
+    : `\nReturn ONLY this JSON (no markdown): {"overallComment":"≤80 Chinese chars","improvedAnswer":"natural professional English","keyImprovements":["tip 1","tip 2","tip 3","tip 4"],"usefulPhrase":"reusable English sentence","followUpSuggestion":"≤80 Chinese chars","customerRisk":"≤60 Chinese chars: what misunderstanding or concern the customer may have","speakableVersion":"a more natural spoken English version the PM can say directly","nextReplyStrategy":"≤60 Chinese chars: how to answer the next customer follow-up","grammarNotes":["..."],"naturalExpressionNotes":["..."],"pmCommunicationNotes":["..."],"customerToneNotes":["..."],"keyVocabulary":["term1","term2"]}`;
 
   // v0.7: spoken review for voice/mixed input
   const isSpoken = inputMethod === 'voice' || inputMethod === 'mixed';
@@ -192,3 +192,5 @@ Give advice that is SPECIFIC to this data — not generic. Reference their actua
 Return ONLY this JSON (no markdown, no code blocks):
 {"coachSummary":"Chinese 2-3 sentence overall assessment","priorityFocus":"Chinese 1 most important direction to focus on","suggestedMindset":"Chinese 1 sentence mindset tip","nextPracticeAdvice":"Chinese 1-2 sentence practice suggestion","encouragement":"Chinese 1 sentence encouragement","risksToAvoid":"Chinese 1-2 communication pitfalls to avoid"}`;
 }
+
+

@@ -1,5 +1,5 @@
-import { getDataHealthSummary } from '../../utils/dataHealth';
-import { exportAllData, downloadAsJson, importFromJson, clearAllWpecData } from '../../utils/dataBackup';
+﻿import { getDataHealthSummary } from '../../utils/dataHealth';
+import { exportAllData, downloadAsJson, importFromJson, clearAllWpecData, downloadTrialNotes, exportTrialNotes } from '../../utils/dataBackup';
 
 interface Props {
   demoLoaded: boolean;
@@ -9,6 +9,7 @@ interface Props {
 export default function DataManagementPanel({ demoLoaded, onClearDemo }: Props) {
   const healthSummary = getDataHealthSummary();
   const isHealthy = healthSummary.includes('正常');
+  const hasTrialNotes = !!exportTrialNotes();
 
   return (
     <div className="bg-white rounded-xl border border-slate-200 p-4 mt-8 mb-8">
@@ -23,6 +24,9 @@ export default function DataManagementPanel({ demoLoaded, onClearDemo }: Props) 
       </div>
       <div className="flex flex-wrap gap-2">
         <button onClick={() => { downloadAsJson(exportAllData()); }} className="btn btn-secondary btn-xs">导出数据</button>
+        {hasTrialNotes && (
+          <button onClick={downloadTrialNotes} className="btn btn-secondary btn-xs">导出试练笔记</button>
+        )}
         <button onClick={() => {
           const input = document.createElement('input');
           input.type = 'file'; input.accept = '.json';

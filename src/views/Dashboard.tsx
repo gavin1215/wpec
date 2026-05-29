@@ -1,6 +1,6 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { TrainingContext, CoachInsightOutput } from '../types';
-import { getTrainingRecords, getCurrentPlan, saveCurrentPlan, clearCurrentPlan, updatePlanStatus, getCoachInsightCache, saveCoachInsightCache } from '../utils/storage';
+import { getTrainingRecords, getCurrentPlan, saveCurrentPlan, clearCurrentPlan, updatePlanStatus, getCoachInsightCache, saveCoachInsightCache, getTrialState, markTrialStarted, isTrialStarted, hasTrialFeedback } from '../utils/storage';
 import { analyzeLearningInsights, generateTrainingPlan } from '../utils/learningInsights';
 import { seedDemoData, clearDemoData } from '../utils/demoData';
 import { aiService } from '../services/ai/aiService';
@@ -11,6 +11,8 @@ import LearningInsightsCard from '../components/dashboard/LearningInsightsCard';
 import TrainingPlanCard from '../components/dashboard/TrainingPlanCard';
 import CoachInsightCard from '../components/dashboard/CoachInsightCard';
 import DataManagementPanel from '../components/dashboard/DataManagementPanel';
+import TrialEntryCard from '../components/dashboard/TrialEntryCard';
+import TrialFeedbackPanel from '../components/dashboard/TrialFeedbackPanel';
 
 interface Props {
   onStart: () => void;
@@ -44,12 +46,30 @@ export default function Dashboard({ onStart, onStartScenario, onViewPhrases, onV
 
   const lastRecord = records[0];
 
+  // Trial state
+  const [trialState, setTrialState] = useState(getTrialState);
+  const showTrial = records.length === 0 || trialState.started;
+  const showFeedback = trialState.completedScenarios.length > 0;
+
   const handleDemoLoad = () => { try { seedDemoData(); setDemoLoaded(true); } catch { alert('演示数据加载失败，请重试。'); } };
   const handleDemoClear = () => { try { clearDemoData(); setDemoLoaded(false); } catch { alert('清除演示数据失败，请先导出备份后重试。'); } };
 
   const handleSavePlan = () => { saveCurrentPlan(plan); window.location.reload(); };
   const handleRebuildPlan = () => { saveCurrentPlan(dynamicPlan); window.location.reload(); };
   const handleClearPlan = () => { clearCurrentPlan(); window.location.reload(); };
+
+  const handleTrialScenario = (scenarioId: string) => {
+    if (!isTrialStarted()) {
+      markTrialStarted();
+      setTrialState(getTrialState());
+    }
+    onStartScenario(scenarioId, {
+      recommendationReason: '试练推荐场景',
+      practiceFocus: ['客户沟通实战'],
+      relatedWeaknesses: [],
+      scenarioTitle: '',
+    });
+  };
 
   const handleGenerateCoach = async (input: Parameters<typeof aiService.generateCoachInsight>[0]): Promise<CoachInsightOutput> => {
     setCoachLoading(true);
@@ -83,6 +103,14 @@ export default function Dashboard({ onStart, onStartScenario, onViewPhrases, onV
         <button onClick={onViewPhrases} className="px-8 py-3 bg-white text-slate-700 rounded-lg font-medium border border-slate-300 hover:bg-slate-50 transition-colors text-lg">查看话术库</button>
       </div>
 
+      {showTrial && (
+        <TrialEntryCard trialState={trialState} onStartScenario={handleTrialScenario} />
+      )}
+
+      {showFeedback && !hasTrialFeedback() && (
+        <TrialFeedbackPanel />
+      )}
+
       {lastRecord && (
         <div className="bg-white rounded-xl border border-slate-200 p-5 mb-8">
           <h2 className="text-sm font-semibold text-slate-400 uppercase tracking-wide mb-3">最近训练</h2>
@@ -101,8 +129,8 @@ export default function Dashboard({ onStart, onStartScenario, onViewPhrases, onV
         </div>
       )}
 
-      {!lastRecord && !demoLoaded && (
-        <DashboardEmptyState onStart={onStart} />
+      {!lastRecord && !demoLoaded && !trialState.started && (
+        <DashboardEmptyState onStartTrial={() => handleTrialScenario('scenario-progress-report')} onStart={onStart} />
       )}
 
       <LearningInsightsCard insights={insights} onStart={onStart} />

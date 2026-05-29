@@ -1097,3 +1097,194 @@ details.round-detail .detail-content {
     width: 100%;
   }
 }
+/* ---- Trial Entry Card ---- */
+.trial-entry-card {
+  background: linear-gradient(135deg, #eff6ff 0%, #f0f9ff 100%);
+  border: 2px solid #bfdbfe;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.trial-entry-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.trial-entry-icon {
+  font-size: 32px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.trial-entry-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e40af;
+  margin-bottom: 4px;
+}
+
+.trial-entry-subtitle {
+  font-size: 14px;
+  color: #3b82f6;
+}
+
+.trial-scenario-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trial-scenario-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  padding: 16px;
+  transition: border-color 0.15s;
+}
+
+.trial-scenario-item:hover {
+  border-color: #93c5fd;
+}
+
+.trial-scenario-done {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+.trial-scenario-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.trial-scenario-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.trial-scenario-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.trial-scenario-desc {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.trial-scenario-meta {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.badge-blue { background: #dbeafe; color: #1d4ed8; }
+.badge-orange { background: #ffedd5; color: #c2410c; }
+
+/* ---- Trial Feedback Panel ---- */
+.trial-feedback-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.trial-feedback-done {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  text-align: center;
+}
+
+.trial-feedback-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.trial-feedback-subtitle {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.trial-feedback-field {
+  margin-bottom: 20px;
+}
+
+.trial-feedback-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.trial-feedback-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.15s;
+}
+
+.trial-feedback-textarea:focus {
+  outline: none;
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.3);
+}
+
+.trial-feedback-radio-group {
+  display: flex;
+  gap: 20px;
+}
+
+.trial-feedback-radio {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.trial-feedback-radio input[type="radio"] {
+  accent-color: #2563eb;
+}
+
+.star-rating {
+  display: flex;
+  gap: 4px;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #cbd5e1;
+  cursor: pointer;
+  padding: 0 2px;
+  transition: color 0.15s;
+}
+
+.star-btn.star-active {
+  color: #f59e0b;
+}
+
+.star-btn:hover:not(:disabled) {
+  color: #fbbf24;
+}
